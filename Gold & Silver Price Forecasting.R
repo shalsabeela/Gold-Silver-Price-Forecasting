@@ -6,7 +6,7 @@ library(ggplot2)
 # ======================
 # LOAD DATA
 # ======================
-data <- read_excel("C:/Users/ACER/OneDrive/Documents/Gold & Silver Price Data.xlsx")
+data <- read_excel("Gold & Silver Price Data.xlsx")
 
 colnames(data) <- c("Date", "Gold", "Silver")
 str(data)
