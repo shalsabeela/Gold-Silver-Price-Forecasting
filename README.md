@@ -1,35 +1,34 @@
-# Gold & Silver Price Forecasting using ARIMA & SARIMA
+# Gold Price Forecasting Using ARIMA
 
-## Overview
+## Project Overview
 
-This project forecasts monthly gold and silver prices using ARIMA and SARIMA models in R.
-
-## Objectives
-
-- Analyze historical price trends.
-- Build forecasting models.
-- Compare forecasting performance using RMSE and MAPE.
+This project forecasts Indonesian gold prices using the ARIMA model in R.
 
 ## Dataset
 
-Monthly Gold and Silver Price Data (2021–2025)
+- Indonesian Gold Price (2021–2025)
 
 ## Tools
 
 - R
 - forecast
-- tseries
 - ggplot2
-- readxl
-
-## Methodology
-
-- Data preprocessing
-- Stationarity test (ADF)
-- ARIMA model selection
-- SARIMA model selection
-- Forecast evaluation
+- tseries
 
 ## Results
 
-The forecasting models were evaluated using RMSE and MAPE to determine the best-performing model for each commodity.
+The best ARIMA model was selected based on AIC.
+The forecasting results are shown below.
+
+![Forecast](figures/forecast.png)
+
+## Repository Structure
+
+- data/
+- scripts/
+- figures/
+- report/
+
+## Author
+
+Chairunnisa Shafira Salsabiila
